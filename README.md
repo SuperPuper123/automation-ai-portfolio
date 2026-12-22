@@ -28,6 +28,9 @@
 - **Блок-схема АПП (логика обновления данных в БД):** [`app-flowchart-db.png`](./04-knowledge-base-case/app-flowchart-db.png)
 - **Шаблон чек-листа приёмки изменений:** [`checklist-template.md`](./04-knowledge-base-case/checklist-template.md)
 
+## Пет-проекты
+- **Userscript для каталогов книг:** [LiveLib → Anna's Archive + Flibusta + Goodreads](https://greasyfork.org/ru/scripts/607253-livelib-anna-s-archive-flibusta-goodreads) — личный скрипт для быстрого перехода между карточками книг и источниками. Практика работы с DOM/интерфейсами в браузере и проверки кода, написанного с помощью LLM.
+
 ## Контакты
 - Telegram: [@heartofrosaliy](https://t.me/heartofrosaliy)
 - Email: danamuza@mail.ru
