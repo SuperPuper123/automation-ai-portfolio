@@ -29,5 +29,5 @@
 - **Шаблон чек-листа приёмки изменений:** [`checklist-template.md`](./04-knowledge-base-case/checklist-template.md)
 
 ## Контакты
-- Telegram: @heartofrosaliy
+- Telegram: [@heartofrosaliy](https://t.me/heartofrosaliy)
 - Email: danamuza@mail.ru
