@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Quick Collector",
+  "version": "1.0",
+  "description": "Добавляет видео в Google Таблицу за пару кликов",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
